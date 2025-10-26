@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=GPIO2 Pin=J2-2
+Removed Pin From Net: NetName=CLK Pin=J2-3
+Added Pin To Net: NetName=CLK Pin=J2-2
+Added Pin To Net: NetName=GPIO2 Pin=J2-3
